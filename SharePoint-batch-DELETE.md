@@ -1,5 +1,5 @@
 
-<img width="774" height="1146" alt="Isavia_SharePointDeleteBatch(2)" src="https://github.com/user-attachments/assets/d6d05a9e-19c2-4980-b55b-2afa988939d3" />  
+<img width="774" height="1146" alt="Isavia_SharePointDeleteBatch(2)" src="https://github.com/user-attachments/assets/fe368ccf-c966-41aa-9200-079a810626f1" />  
    
   
 <img width="701" height="437" alt="Isavia_SharePointDeleteBatch4" src="https://github.com/user-attachments/assets/d77626ae-5eb8-41a0-829d-d471f1609597" />
