@@ -15,7 +15,7 @@ Template:
 {
     "inputs": "--changeset_@{actions('settings')?['trackedProperties']['changeSetGUID']}\nContent-Type: application/http\nContent-Transfer-Encoding: binary\n\nDELETE @{outputs('settings')['siteAddress']}/_api/web/lists/getByTitle('@{outputs('settings')?['listName']}')/items(|ID|) HTTP/1.1\nContent-Type: application/json;odata=verbose\nAccept: application/json;odata=verbose\nIF-MATCH: *\n",
     "metadata": {
-        "operationMetadataId": "72fdfdba-6ab2-4886-b5e1-27e0cc649391"
+        "operationMetadataId": "GUID"
     }
 }
   
@@ -85,7 +85,7 @@ Send_an_HTTP_request_to_SharePoint:
         }
     },
     "metadata": {
-        "operationMetadataId": "403b1052-3b0f-4c54-9e3a-9d9732eeceba"
+        "operationMetadataId": "GUID"
     }
 } 
   
