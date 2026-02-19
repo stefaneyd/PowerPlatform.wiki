@@ -7,8 +7,9 @@ Change type: Added
 Table name: Contacts  
 Scope: Organization  
 Filter rows: st2_admin eq true  
-   
-<img width="301" height="318" alt="PowerAutomateRelatedRows2" src="https://github.com/user-attachments/assets/e9c8e603-d429-44b7-933e-62d4b1e0aef1" />  
+    
+<img width="601" height="636" alt="PowerAutomateRelatedRows2(2)" src="https://github.com/user-attachments/assets/73873ee2-ab57-41ff-8fb6-36b3f7b36a49" />
+
   
 ### HTTP - Check if User Guest Exists
 Method: GET   
@@ -58,7 +59,8 @@ https://orgID.crm4.dynamics.com/api/data/v9.1/mspp_webroles(GUID)
 API can be v9.1 or 9.2
 
 
-<img width="301" height="370" alt="PowerAutomateRelatedRows5" src="https://github.com/user-attachments/assets/fdf25dd1-686a-4f18-adc1-acd1c7884cd5" />
+<img width="601" height="739" alt="PowerAutomateRelatedRows5(2)" src="https://github.com/user-attachments/assets/f20ae0d9-f799-4a2b-9827-6f4aef8be38f" />
+
   
 ### HTTP - Add Guest User
 Method: POST  
