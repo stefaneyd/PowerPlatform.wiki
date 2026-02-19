@@ -75,7 +75,7 @@ Not using any code
 
 When you save the CustomConnector it creates the connection.  
 Some times there is an error When saving, you can switch to Swagger editor and fix it by adding forward slash in the line that has the error.   
-<img width="700" height="660" alt="CustomConnector5" src="https://github.com/user-attachments/assets/5997cbf0-71eb-4d9c-af7b-b99a576959de" />
+<img width="800" height="800" alt="CustomConnector5" src="https://github.com/user-attachments/assets/5997cbf0-71eb-4d9c-af7b-b99a576959de" />
 
 
 # Other notes:
