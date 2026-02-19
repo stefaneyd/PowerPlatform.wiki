@@ -7,8 +7,8 @@ Change type: Added
 Table name: Contacts  
 Scope: Organization  
 Filter rows: st2_admin eq true  
-  
-![alt Trigger](file://Images/PowerAutomateRelatedRows2.png)  
+   
+<img width="301" height="318" alt="PowerAutomateRelatedRows2" src="https://github.com/user-attachments/assets/e9c8e603-d429-44b7-933e-62d4b1e0aef1" />  
   
 ### HTTP - Check if User Guest Exists
 Method: GET   
@@ -17,24 +17,25 @@ Headers:
 -	Content-type: application/json  
 
 Authentication: Active Directory OAuth  
-Tenant: 917bb986-2f2c-42c2-863e-7ccab03cc630  
+Tenant: GUID 
 Audience: https://graph.microsoft.com  
 Client ID: @{parameters('ClientID (st2_ClientID)')}  
 Credential Type: Secret  
 Secret: @{parameters('Secret (st2_Secret)')}  
   
 Check entity json:  
-https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'mspp_webrole'  
-https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole_contact'  
+https://orgID.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'mspp_webrole'  
+https://orgID.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole_contact'  
 
 Get Row by ID json object for Account, you can get the API URL
-"@odata.context": "https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.1/$metadata#accounts/$entity",
+"@odata.context": "https://orgID.crm4.dynamics.com/api/data/v9.1/$metadata#accounts/$entity",
   
 Account:  
 outputs('Get_a_row_by_ID')?['body/st2_accounttype@OData.Community.Display.V1.FormattedValue']  
 for the account type Ráðgjaf or Verktaki  
+  
+<img width="319" height="233" alt="PowerAutomateRelatedRows3" src="https://github.com/user-attachments/assets/b27c3082-2f4e-4fe5-8ce8-5cb6f7b4f0ad" />  
 
-![alt Trigger](file://Images/PowerAutomateRelatedRows3.png)  
   
 ### Web Roles
 Filter rows: mspp_name eq 'Tengilliður ráðgjafa'  
@@ -43,20 +44,22 @@ or mspp_name eq 'Tengilliður verktaka'
 ### WebRoleID:  
 first(outputs('List_rows')?['body/value'])?['mspp_webroleid']  
   
-![alt Trigger](file://Images/PowerAutomateRelatedRows4.png)
+<img width="304" height="122" alt="PowerAutomateRelatedRows4" src="https://github.com/user-attachments/assets/399b6907-76f1-428b-89cc-6b053708f5ba" />  
+
   
 ### Relate rows  
 Table name: Contacts  
 Row ID: Contact  
 Relationship: Contact - powerpagescomponent_mspp_webrole_contact  
-Relate with: https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.1/mspp_webroles(@{variables('WebRole')})  
+Relate with: https://orgID.crm4.dynamics.com/api/data/v9.1/mspp_webroles(@{variables('WebRole')})  
   
-https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.1/mspp_webroles(GUID)  
+https://orgID.crm4.dynamics.com/api/data/v9.1/mspp_webroles(GUID)  
   
 API can be v9.1 or 9.2
 
 
-![alt Trigger](file://Images/PowerAutomateRelatedRows5.png)
+<img width="301" height="370" alt="PowerAutomateRelatedRows5" src="https://github.com/user-attachments/assets/fdf25dd1-686a-4f18-adc1-acd1c7884cd5" />
+  
 ### HTTP - Add Guest User
 Method: POST  
 URI: https://graph.microsoft.com/v1.0/invitations  
@@ -72,7 +75,7 @@ Body:
 }  
 
 Authentication: Active Directory OAuth  
-Tenant: 917bb986-2f2c-42c2-863e-7ccab03cc630  
+Tenant: GUID 
 Audience: https://graph.microsoft.com  
 Client ID: @{parameters('ClientID (st2_ClientID)')}  
 Credential Type: Secret  
@@ -80,15 +83,14 @@ Secret: @{parameters('Secret (st2_Secret)')}
 
 
 ### Other
-https://login.microsoftonline.com/common/oauth2/authorize?resource=orgb6f8f23d.crm4.dynamics.com  
-https://orgb6f8f23d.crm4.dynamics.com/main.aspx?settingsonly=true#208777931  
-https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole_contact'  
+https://login.microsoftonline.com/common/oauth2/authorize?resource=orgID.crm4.dynamics.com  
+https://orID.crm4.dynamics.com/main.aspx?settingsonly=true#208777931  
+https://orgID.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole_contact'  
 GET /api/data/v9.2/powerpagecomponent_mspp_webroles?$filter=mspp_name eq 'Authenticated Users'  
-https://orgb6f8f23d.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole'  
+https://orgID.crm4.dynamics.com/api/data/v9.2/EntityDefinitions?$filter=LogicalName eq 'powerpagecomponent_mspp_webrole'  
 
-https://veitur-dev-radgjafamat.powerappsportals.com  
 
 powerpagecomponent_mspp_webrole_contact  
-powerpagecomponentid eq '55cd95eb-e7d9-f011-8544-000d3a44bfb0'  
+powerpagecomponentid eq 'GUID'  
 
 https://learn.microsoft.com/en-us/power-automate/dataverse/relate-unrelate-rows
