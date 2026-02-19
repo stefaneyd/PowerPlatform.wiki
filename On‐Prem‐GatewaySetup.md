@@ -18,6 +18,8 @@ Go to Start > Settings > Accounts > Family & other users.
 Under "Other users," click Add someone else to this PC.  
 In the Microsoft account window, click I don't have this person's sign-in information.  
 On the next screen, click Add a user without a Microsoft account.  
+
+
 Enter a username and a password, then click Next.  
 Using Computer Management:  
 Right-click the Start button and select Computer Management.  
@@ -35,40 +37,51 @@ In the dialog box, type the name of the user account you just created, click Che
 Click OK in the "Log on as a service Properties" window to save the changes.  
 
 ## Add user to Admin Group
-![alt AdminGroup](file:Images/AddLocalUserToAdminGroup.png)
+<img width="395" height="450" alt="AddLocalUserToAdminGroup2" src="https://github.com/user-attachments/assets/cf51e3bf-9d81-4861-a366-a26903aa74cf" />
 
 
 # Create Folder and Share it
 Share this folder C:\GatewayFolder  
 And give the user GatewayService read and write access to the folder  
 \\\\LENOVO\GatewayFolder  
-![alt FolderSecurity](file:Images/ShareFolderSecurity.png)
+<img width="355" height="484" alt="ShareFolderSecurity2" src="https://github.com/user-attachments/assets/d6693c50-aa5b-46b1-a0c0-cc8cf08e061a" />
+
 
 # Power Platform Create Connection
 Now you can Create connection in the Power Platform,  
 use the File System connector and the gateway DataGatewayName  
 LENOVO\GatewayService  
 password  
-![alt ConnectionRef](file:Images/GatewayFileSystemConnector.png){ width=600px }
+<img width="1018" height="828" alt="GatewayFileSystemConnector" src="https://github.com/user-attachments/assets/a6814460-719a-42b7-80ad-3abd67bc0a82" />
+
 
 # Add Rest API to you Local IIS
-![alt IISRestAPI](file:Images/IISRestAPI.png){ width=800px }  
-In Power Platform create new Custom connector  
-![alt IISRestAPI](file:Images/CustomConnector1.png){ width=800px }  
+<img width="1219" height="683" alt="IISRestAPI2" src="https://github.com/user-attachments/assets/50359a1c-d635-46f2-b552-9146f43a8326" />
+
+In Power Platform create new Custom connector   
+<img width="681" height="707" alt="CustomConnector1" src="https://github.com/user-attachments/assets/43a6244d-34af-43dd-8760-20791e1b1c4b" />
+
 No Authentication in this Rest API  
-In Definition +New Action give it Summary, Description and Operation ID.  
-![alt IISRestAPI](file:Images/CustomConnector2.png){ width=800px }  
-In the Request click +Import from sample, paste the url choose the Verb like GET and add headers if needed.  
-![alt IISRestAPI](file:Images/CustomConnector4.png)  
+In Definition +New Action give it Summary, Description and Operation ID.    
+<img width="1007" height="1200" alt="CustomConnector2" src="https://github.com/user-attachments/assets/16e0c0b5-83ef-4a6f-80a5-88f2cc80127c" />
+
+In the Request click +Import from sample, paste the url choose the Verb like GET and add headers if needed.   
+<img width="446" height="455" alt="CustomConnector4" src="https://github.com/user-attachments/assets/2d9990a7-203c-4003-bfab-df6c5af35737" />
+
 Not using any code  
 
-![alt IISRestAPI](file:Images/CustomConnector3.png){ width=800px }  
+
+<img width="993" height="1179" alt="CustomConnector3" src="https://github.com/user-attachments/assets/3c293dbc-fa97-4690-a310-2ce6e80fea7d" /> 
+
 When you save the CustomConnector it creates the connection.  
-Some times there is an error When saving, you can switch to Swagger editor and fix it by adding forward slash in the line that has the error.  
-![alt IISRestAPI](file:Images/CustomConnector5.png){ width=800px } 
+Some times there is an error When saving, you can switch to Swagger editor and fix it by adding forward slash in the line that has the error.   
+<img width="1660" height="856" alt="CustomConnector5" src="https://github.com/user-attachments/assets/5997cbf0-71eb-4d9c-af7b-b99a576959de" />
+
 
 # Other notes:
 ## not used:   
+
+
 AzureAD\UserName  
 .\GatewayService
 
